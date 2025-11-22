@@ -21,7 +21,7 @@ function Herosection() {
             <img src={Ellipse} alt={Ellipse} className="lg:w-130 w-75" />
           </div>
 
-          <p className="mt-2 text-black font-normal lg:text-[20px] text-[14px] leading-6">
+          <p className="mt-2 text-black font-normal lg:text-[20px] text-[15px] lg:mx-0 mx-10 lg:leading-6 ">
             Discover coconut paradise. Our coconut beauty products leave skin refreshing and hydrated.
           </p>
 
