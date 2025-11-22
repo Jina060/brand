@@ -4,7 +4,7 @@ import { RxTwitterLogo } from "react-icons/rx";
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-[#F5FFF1] mt-36 py-18">
+    <footer className="w-full bg-[#F5FFF1] lg:mt-36 mt-20 py-18">
       <div className="max-w-7xl mx-auto lg:pl-16 lg:pr-0 px-6 grid grid-cols-1 md:grid-cols-3 gap-10 items-center">
         {/* LEFT SECTION */}
         <motion.div
@@ -14,7 +14,7 @@ export default function Footer() {
           viewport={{ once: true }}
           className="space-y-6"
         >
-          <h1 className="text-[48px] font-bold text-[#376600] leading-none tracking-tight">
+          <h1 className="lg:text-[48px] text-3xl font-bold text-[#376600] leading-none tracking-tight">
             BRAND
           </h1>
 
@@ -35,13 +35,13 @@ export default function Footer() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="bg-[#4C7B00] w-full h-45 pl-1 pr-6 py-10 text-white shadow-lg lg:col-span-2 flex flex-row gap-18 items-center justify-center"
+          className="bg-[#4C7B00] w-full lg:h-45 h-30 lg:pl-1 lg:pr-6 lg:py-10 px-4 text-white shadow-lg col-span-2 flex flex-row lg:gap-18 gap-10 items-center justify-center"
         >
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-5">
+            <h2 className="text-xl md:text-4xl font-bold lg:mb-5">
               Let’s Get in Touch!
             </h2>
-            <p className="text-lg opacity-90 mb-8">
+            <p className="lg:text-lg text-sm opacity-90 lg:mb-8">
               Subscribe to our Newsletter
             </p>
           </div>

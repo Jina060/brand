@@ -7,7 +7,7 @@ import StatsBar from "./StatsBar";
 
 function Herosection() {
   return (
-    <section className="pt-26 bg-white">
+    <section className="lg:pt-26 pt-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* HERO HEADER */}
         <div className="text-center mt-10 lg:mt-8">
@@ -29,7 +29,7 @@ function Herosection() {
           <div className="mt-6 lg:mt-12 flex mb-17 lg:mb-5 items-center justify-center gap-3">
             <motion.a
               whileHover={{ y: -3 }}
-              className="inline-flex items-center text-[15px] lg:px-6 px-4 py-3 
+              className="inline-flex items-center text-[13px] lg:px-6 px-4 py-3 
              text-white rounded-full border-[3px] border-[#4C7501]
              bg-[#578404] 
              bg-linear-to-b from-[#578404] via-[#578404] via-75% to-white/80
@@ -42,7 +42,7 @@ function Herosection() {
             </motion.a>
             <motion.a
               whileHover={{ scale: 1.02 }}
-              className="inline-flex items-center text-[15px] lg:px-5 px-3 py-3 border-3 border-[#4C7501] text-black rounded-full"
+              className="inline-flex items-center text-[13px] lg:px-5 px-3 py-3 border-3 border-[#4C7501] text-black rounded-full"
               href="#"
             >
               Speak to our aesthetician

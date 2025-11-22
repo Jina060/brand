@@ -25,10 +25,10 @@ export default function ReviewsSection() {
     <section className="relative w-full py-10 px-6 md:px-12 lg:px-20 overflow-hidden bg-white">
 
       {/* Left blur */}
-      <div className="absolute left-0 top-10 w-90 h-30 bg-[#ABF620]/50 blur-[180px] rounded-full"></div>
+      <div className="absolute left-0 top-10 lg:w-90 w-40 lg:h-30 h-15 bg-[#ABF620]/50 blur-[180px] rounded-full"></div>
 
       {/* Right blur */}
-      <div className="absolute right-0 top-10 w-90 h-30 bg-[#ABF620]/50 blur-[180px] rounded-full"></div>
+      <div className="absolute right-0 top-10 lg:w-90 w-40 lg:h-30 h-15 bg-[#ABF620]/50 blur-[180px] rounded-full"></div>
 
       {/* Slanted milk splash background image */}   
       <img
