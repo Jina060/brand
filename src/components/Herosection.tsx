@@ -12,7 +12,7 @@ function Herosection() {
         {/* HERO HEADER */}
         <div className="text-center mt-10 lg:mt-8">
           {/* Title: use clamp for fluid sizing */}
-          <h1 className="font-bold text-[36px] sm:text-5xl lg:text-[64px] leading-tight text-[#4b3513]">
+          <h1 className="font-bold text-[30px] sm:text-5xl lg:text-[64px] leading-tight text-[#4b3513]">
             TROPICAL COCONUT
           </h1>
 
@@ -21,7 +21,7 @@ function Herosection() {
             <img src={Ellipse} alt={Ellipse} className="lg:w-130 w-75" />
           </div>
 
-          <p className="mt-2 text-black font-normal lg:text-[20px] text-[16px] leading-6">
+          <p className="mt-2 text-black font-normal lg:text-[20px] text-[14px] leading-6">
             Discover coconut paradise. Our coconut beauty products leave skin refreshing and hydrated.
           </p>
 
