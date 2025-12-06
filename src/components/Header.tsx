@@ -1,12 +1,14 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { Link } from "react-router-dom";
+
 
 const NavLinks = [
-  { label: "Home", href: "#" },
-  { label: "Products", href: "#" },
-  { label: "About Us", href: "#" },
-  { label: "Contact", href: "#" },
-  { label: "FAQ", href: "#" },
+  { label: "Home", href: "/" },
+  { label: "Products", href: "/Product" },
+  { label: "About Us", href: "/aboutus" },
+  { label: "Contact", href: "/contact" },
+  { label: "FAQ", href: "/FAQ" },
 ];
 
 function Header() {
@@ -21,11 +23,11 @@ function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-shadow border-b-2 border-black/20 backdrop-blur-sm ${
-        scrolled ? "shadow-md bg-white/90" : "bg-white/60"
+      className={`fixed top-0 left-0 right-0 z-50 transition-shadow border-b-2 border-black/20 ${
+        scrolled ? "shadow-md bg-white" : "bg-white"
       }`} 
     >
-      <div className="max-w-7xl mx-auto px-6 sm:px-6 lg:px-16 lg:py-2">
+      <div className="max-w-[1440px] px-6 sm:px-6 lg:px-24 mx-auto lg:py-2">
         <div className="flex items-center justify-between h-22">
           {/* Left: Logo */}
           <div className="flex items-center">
@@ -38,13 +40,13 @@ function Header() {
           {/* Center: Desktop nav */}
           <nav className="hidden md:flex space-x-8 items-center">
             {NavLinks.map((l) => (
-              <a
+              <Link
                 key={l.label}
-                href={l.href}
+                to={l.href}
                 className="text-[16px] text-gray-700 hover:text-[#578404] transition"
               >
                 {l.label}
-              </a>
+              </Link>
             ))}
           </nav>
 

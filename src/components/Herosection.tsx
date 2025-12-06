@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import lotion from "../assets/lotion.png";
-
 import Ellipse from "../assets/Ellipse.png";
 import smallLotion from "../assets/smallLotion.png";
 import StatsBar from "./StatsBar";
@@ -31,7 +30,7 @@ function Herosection() {
               whileHover={{ y: -3 }}
               className="inline-flex items-center text-[13px] lg:px-6 px-4 py-3 
              text-white rounded-full border-[3px] border-[#4C7501]
-             bg-[#578404] 
+             bg-[#578404]
              bg-linear-to-b from-[#578404] via-[#578404] via-75% to-white/80
              [bg-size:100%_200%] [bg-position:0_0]
              shadow-md"
@@ -42,7 +41,7 @@ function Herosection() {
             </motion.a>
             <motion.a
               whileHover={{ scale: 1.02 }}
-              className="inline-flex items-center text-[13px] lg:px-5 px-3 py-3 border-3 border-[#4C7501] text-black rounded-full"
+              className="inline-flex items-center lg:text-[16px] text-[13px] lg:px-5 px-3 py-3 border-3 border-[#4C7501] text-black rounded-full"
               href="#"
             >
               Speak to our aesthetician
@@ -62,7 +61,7 @@ function Herosection() {
               {/* central product image container */}
               <div className="relative">
                 {/* background milk splash / decorative circle - replace with image or keep white */}
-                <div className="w-full h-100 md:h-130 flex items-center justify-center ml-2">
+                <div className="w-full h-100 md:h-130 lg:h-130 xl:h-160 flex items-center justify-center ml-2">
                   {/* Replace the img src with your product image path */}
                   <img
                     src={lotion}
